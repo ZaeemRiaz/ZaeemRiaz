@@ -1,6 +1,6 @@
 ## Hi, I'm Zaeem
 
-Senior Data Engineer in Lahore, Pakistan, working remotely. I build and run production data platforms in Python and SQL on AWS and GCP.
+Senior Data Engineer working remotely. I build and run production data platforms in Python and SQL on AWS and GCP.
 
 **What I work on**
 
